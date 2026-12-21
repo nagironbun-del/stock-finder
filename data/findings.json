@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:25:10.404605+09:00",
-  "generated_at_utc": "2026-12-14T09:28:06.531425+00:00",
+  "generated_at": "2026-12-21T09:17:49.610604+09:00",
+  "generated_at_utc": "2026-12-21T00:19:40.451402+00:00",
   "weights": {
     "value": 40,
     "growth": 40,
@@ -11,204 +11,34 @@
     "JP": {
       "top": [
         {
-          "ticker": "5714.T",
-          "name": "DOWA HOLDINGS",
-          "sector": "Basic Materials",
-          "industry": "Other Industrial Metals & Mining",
-          "price": 7308.0,
-          "market_cap": 429548077056,
-          "currency": "JPY",
-          "total_score": 84.4,
-          "axis_scores": {
-            "value": 83.8,
-            "growth": 83.2,
-            "timing": 88.0
-          },
-          "value": {
-            "trailing_pe": {
-              "score": 95,
-              "note": "PER非常に割安 (4.8)",
-              "value": 4.7752223
-            },
-            "forward_pe": {
-              "score": 65,
-              "note": "予想PER やや割安 (15.1)",
-              "value": 15.119478
-            },
-            "pbr": {
-              "score": 90,
-              "note": "PBR割安(資産割れ 0.89)",
-              "value": 0.893051
-            },
-            "peg": {
-              "score": 95,
-              "note": "PEG非常に割安 (0.41)",
-              "value": 0.41
-            },
-            "dividend": {
-              "score": 70,
-              "note": "配当利回り 574.00% (高め・要持続性確認)",
-              "value": 5.74
-            }
-          },
-          "growth": {
-            "revenue_growth": {
-              "score": 95,
-              "note": "売上成長 +53.9% (急成長)",
-              "value": 0.539
-            },
-            "earnings_growth": {
-              "score": 95,
-              "note": "利益成長 +158.8% (急成長)",
-              "value": 1.588
-            },
-            "roe": {
-              "score": 85,
-              "note": "ROE 20.3% (高効率)",
-              "value": 0.20344
-            },
-            "operating_margin": {
-              "score": 45,
-              "note": "営業利益率 7.1%",
-              "value": 0.0709
-            },
-            "target_upside": {
-              "score": 80,
-              "note": "目標まで +22.3%",
-              "current": 7308.0,
-              "target": 8938.333
-            }
-          },
-          "timing": {
-            "fifty_two_week_position": {
-              "score": 90,
-              "note": "52週下位20%圏 (高値から-41.0%)",
-              "low": 6475.0,
-              "high": 12380.0,
-              "current": 7308.0
-            },
-            "return_6m": {
-              "score": 85,
-              "note": "6ヶ月 -26.0% (調整局面)",
-              "value": -0.2595744680851064
-            }
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "5020.T",
-          "name": "ENEOS HOLDINGS INC",
-          "sector": "Energy",
-          "industry": "Oil & Gas Refining & Marketing",
-          "price": 1163.0,
-          "market_cap": 3036840198144,
-          "currency": "JPY",
-          "total_score": 82.1,
-          "axis_scores": {
-            "value": 88.2,
-            "growth": 78.0,
-            "timing": 78.0
-          },
-          "value": {
-            "trailing_pe": {
-              "score": 95,
-              "note": "PER非常に割安 (4.4)",
-              "value": 4.4161763
-            },
-            "forward_pe": {
-              "score": 80,
-              "note": "予想PER割安 (11.7)",
-              "value": 11.691967
-            },
-            "pbr": {
-              "score": 90,
-              "note": "PBR割安(資産割れ 0.81)",
-              "value": 0.8122479
-            },
-            "peg": {
-              "score": 95,
-              "note": "PEG非常に割安 (0.18)",
-              "value": 0.18
-            },
-            "dividend": {
-              "score": 70,
-              "note": "配当利回り 327.00% (高め・要持続性確認)",
-              "value": 3.27
-            }
-          },
-          "growth": {
-            "revenue_growth": {
-              "score": 85,
-              "note": "売上成長 +19.2%",
-              "value": 0.192
-            },
-            "earnings_growth": {
-              "score": 75,
-              "note": "利益成長 +24.1%",
-              "value": 0.241
-            },
-            "roe": {
-              "score": 85,
-              "note": "ROE 19.6% (高効率)",
-              "value": 0.19625
-            },
-            "operating_margin": {
-              "score": 45,
-              "note": "営業利益率 6.6%",
-              "value": 0.065749995
-            },
-            "target_upside": {
-              "score": 95,
-              "note": "目標まで +42.2% (大幅上振れ余地)",
-              "current": 1163.0,
-              "target": 1653.3334
-            }
-          },
-          "timing": {
-            "fifty_two_week_position": {
-              "score": 80,
-              "note": "52週下半分 (高値から-25.1%)",
-              "low": 1052.0,
-              "high": 1552.5,
-              "current": 1163.0
-            },
-            "return_6m": {
-              "score": 75,
-              "note": "6ヶ月 -5.4%",
-              "value": -0.054031144811149234
-            }
-          },
-          "market": "JP"
-        },
-        {
           "ticker": "8473.T",
           "name": "SBI HOLDINGS INC",
           "sector": "Financial Services",
           "industry": "Financial Conglomerates",
-          "price": 2592.0,
-          "market_cap": 1675739398144,
+          "price": 2633.5,
+          "market_cap": 1702569312256,
           "currency": "JPY",
-          "total_score": 80.9,
+          "total_score": 83.3,
           "axis_scores": {
             "value": 92.8,
             "growth": 73.5,
-            "timing": 72.0
+            "timing": 84.0
           },
           "value": {
             "trailing_pe": {
               "score": 95,
-              "note": "PER非常に割安 (3.6)",
-              "value": 3.6433148
+              "note": "PER非常に割安 (3.7)",
+              "value": 3.7016473
             },
             "forward_pe": {
               "score": 95,
-              "note": "予想PER非常に割安 (6.4)",
-              "value": 6.3702717
+              "note": "予想PER非常に割安 (6.5)",
+              "value": 6.472265
             },
             "pbr": {
               "score": 90,
-              "note": "PBR割安(資産割れ 0.86)",
-              "value": 0.8615388
+              "note": "PBR割安(資産割れ 0.88)",
+              "value": 0.8753328
             },
             "peg": {
               "score": 95,
@@ -244,278 +74,108 @@
             },
             "target_upside": {
               "score": 95,
-              "note": "目標まで +45.1% (大幅上振れ余地)",
-              "current": 2592.0,
+              "note": "目標まで +42.8% (大幅上振れ余地)",
+              "current": 2633.5,
               "target": 3760.0
             }
           },
           "timing": {
             "fifty_two_week_position": {
-              "score": 70,
-              "note": "52週安値圏 (高値から-33.0%、業績悪化リスク要確認)",
-              "low": 2580.0,
+              "score": 90,
+              "note": "52週下位20%圏 (高値から-31.9%)",
+              "low": 2480.0,
               "high": 3866.0,
-              "current": 2592.0
+              "current": 2633.5
             },
             "return_6m": {
               "score": 75,
-              "note": "6ヶ月 -11.3%",
-              "value": -0.11281529628568987
+              "note": "6ヶ月 -7.0%",
+              "value": -0.06991011765704058
             }
           },
           "market": "JP"
         },
         {
-          "ticker": "5801.T",
-          "name": "FURUKAWA ELECTRIC CO",
-          "sector": "Industrials",
-          "industry": "Electrical Equipment & Parts",
-          "price": 1979.5,
-          "market_cap": 1392950116352,
+          "ticker": "5714.T",
+          "name": "DOWA HOLDINGS",
+          "sector": "Basic Materials",
+          "industry": "Other Industrial Metals & Mining",
+          "price": 7601.0,
+          "market_cap": 446769954816,
           "currency": "JPY",
-          "total_score": 80.3,
+          "total_score": 82.9,
           "axis_scores": {
-            "value": 79.8,
-            "growth": 85.0,
-            "timing": 72.0
+            "value": 83.8,
+            "growth": 79.5,
+            "timing": 88.0
           },
           "value": {
             "trailing_pe": {
-              "score": 85,
-              "note": "PER割安 (10.9)",
-              "value": 10.914154
+              "score": 95,
+              "note": "PER非常に割安 (5.0)",
+              "value": 4.9666753
             },
             "forward_pe": {
-              "score": 95,
-              "note": "予想PER非常に割安 (6.7)",
-              "value": 6.674872
+              "score": 65,
+              "note": "予想PER やや割安 (15.7)",
+              "value": 15.725664
             },
             "pbr": {
-              "score": 35,
-              "note": "PBR やや割高 (3.06)",
-              "value": 3.0620563
+              "score": 90,
+              "note": "PBR割安(資産割れ 0.93)",
+              "value": 0.92885613
             },
             "peg": {
               "score": 95,
-              "note": "PEG非常に割安 (0.23)",
-              "value": 0.23
+              "note": "PEG非常に割安 (0.43)",
+              "value": 0.43
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 112.00% (高め・要持続性確認)",
-              "value": 1.12
+              "note": "配当利回り 552.00% (高め・要持続性確認)",
+              "value": 5.52
             }
           },
           "growth": {
             "revenue_growth": {
-              "score": 85,
-              "note": "売上成長 +17.5%",
-              "value": 0.175
+              "score": 95,
+              "note": "売上成長 +53.9% (急成長)",
+              "value": 0.539
             },
             "earnings_growth": {
               "score": 95,
-              "note": "利益成長 +369.3% (急成長)",
-              "value": 3.693
+              "note": "利益成長 +158.8% (急成長)",
+              "value": 1.588
             },
             "roe": {
-              "score": 95,
-              "note": "ROE 28.4% (非常に高効率)",
-              "value": 0.2845
+              "score": 85,
+              "note": "ROE 20.3% (高効率)",
+              "value": 0.20344
             },
             "operating_margin": {
               "score": 45,
               "note": "営業利益率 7.1%",
-              "value": 0.07118
+              "value": 0.0709
             },
             "target_upside": {
-              "score": 95,
-              "note": "目標まで +97.2% (大幅上振れ余地)",
-              "current": 1979.5,
-              "target": 3904.4443
-            }
-          },
-          "timing": {
-            "fifty_two_week_position": {
-              "score": 80,
-              "note": "52週下半分 (高値から-68.3%)",
-              "low": 884.1,
-              "high": 6241.0,
-              "current": 1979.5
-            },
-            "return_6m": {
-              "score": 60,
-              "note": "6ヶ月 -54.8% (大幅下落・要因確認)",
-              "value": -0.5484944956974056
-            }
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "5802.T",
-          "name": "SUMITOMO ELECTRIC INDUSTRIES",
-          "sector": "Consumer Cyclical",
-          "industry": "Auto Parts",
-          "price": 1423.0,
-          "market_cap": 4440154177536,
-          "currency": "JPY",
-          "total_score": 80.0,
-          "axis_scores": {
-            "value": 78.2,
-            "growth": 82.8,
-            "timing": 78.0
-          },
-          "value": {
-            "trailing_pe": {
-              "score": 70,
-              "note": "PER やや割安 (14.3)",
-              "value": 14.25566
-            },
-            "forward_pe": {
-              "score": 95,
-              "note": "予想PER非常に割安 (6.4)",
-              "value": 6.4380403
-            },
-            "pbr": {
               "score": 55,
-              "note": "PBR 平均 (1.54)",
-              "value": 1.5437708
-            },
-            "peg": {
-              "score": 85,
-              "note": "PEG割安 (0.75)",
-              "value": 0.75
-            },
-            "dividend": {
-              "score": 70,
-              "note": "配当利回り 316.00% (高め・要持続性確認)",
-              "value": 3.16
-            }
-          },
-          "growth": {
-            "revenue_growth": {
-              "score": 85,
-              "note": "売上成長 +17.1%",
-              "value": 0.171
-            },
-            "earnings_growth": {
-              "score": 85,
-              "note": "利益成長 +48.0%",
-              "value": 0.48
-            },
-            "roe": {
-              "score": 85,
-              "note": "ROE 16.2% (高効率)",
-              "value": 0.16233999
-            },
-            "operating_margin": {
-              "score": 60,
-              "note": "営業利益率 8.8%",
-              "value": 0.0881
-            },
-            "target_upside": {
-              "score": 95,
-              "note": "目標まで +84.9% (大幅上振れ余地)",
-              "current": 1423.0,
-              "target": 2631.0
+              "note": "目標まで +4.3%",
+              "current": 7601.0,
+              "target": 7925.6665
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 90,
-              "note": "52週下位20%圏 (高値から-61.7%)",
-              "low": 1220.0,
-              "high": 3712.5,
-              "current": 1423.0
+              "note": "52週下位20%圏 (高値から-38.6%)",
+              "low": 6857.0,
+              "high": 12380.0,
+              "current": 7601.0
             },
             "return_6m": {
-              "score": 60,
-              "note": "6ヶ月 -50.2% (大幅下落・要因確認)",
-              "value": -0.5020306707881832
-            }
-          },
-          "market": "JP"
-        },
-        {
-          "ticker": "1605.T",
-          "name": "INPEX CORPORATION",
-          "sector": "Energy",
-          "industry": "Oil & Gas E&P",
-          "price": 3265.0,
-          "market_cap": 3719864516608,
-          "currency": "JPY",
-          "total_score": 79.2,
-          "axis_scores": {
-            "value": 88.2,
-            "growth": 70.8,
-            "timing": 78.0
-          },
-          "value": {
-            "trailing_pe": {
-              "score": 95,
-              "note": "PER非常に割安 (7.5)",
-              "value": 7.4838977
-            },
-            "forward_pe": {
-              "score": 80,
-              "note": "予想PER割安 (12.2)",
-              "value": 12.16468
-            },
-            "pbr": {
-              "score": 90,
-              "note": "PBR割安(資産割れ 0.76)",
-              "value": 0.75741935
-            },
-            "peg": {
-              "score": 95,
-              "note": "PEG非常に割安 (0.23)",
-              "value": 0.23
-            },
-            "dividend": {
-              "score": 70,
-              "note": "配当利回り 333.00% (高め・要持続性確認)",
-              "value": 3.33
-            }
-          },
-          "growth": {
-            "revenue_growth": {
-              "score": 30,
-              "note": "売上 -9.1% (減少)",
-              "value": -0.091
-            },
-            "earnings_growth": {
-              "score": 95,
-              "note": "利益成長 +113.3% (急成長)",
-              "value": 1.133
-            },
-            "roe": {
-              "score": 70,
-              "note": "ROE 11.2%",
-              "value": 0.1117
-            },
-            "operating_margin": {
-              "score": 90,
-              "note": "営業利益率 54.0% (高収益体質)",
-              "value": 0.54018
-            },
-            "target_upside": {
-              "score": 80,
-              "note": "目標まで +24.0%",
-              "current": 3265.0,
-              "target": 4050.0
-            }
-          },
-          "timing": {
-            "fifty_two_week_position": {
-              "score": 90,
-              "note": "52週下位20%圏 (高値から-34.1%)",
-              "low": 3020.0,
-              "high": 4955.0,
-              "current": 3265.0
-            },
-            "return_6m": {
-              "score": 60,
-              "note": "6ヶ月 -5.0%",
-              "value": -0.04993127804228492
+              "score": 85,
+              "note": "6ヶ月 -21.4% (調整局面)",
+              "value": -0.21396070320579108
             }
           },
           "market": "JP"
@@ -525,30 +185,30 @@
           "name": "ORIX CORPORATION",
           "sector": "Financial Services",
           "industry": "Financial Conglomerates",
-          "price": 5208.0,
-          "market_cap": 5562791100416,
+          "price": 5290.0,
+          "market_cap": 5650377605120,
           "currency": "JPY",
-          "total_score": 79.0,
+          "total_score": 80.8,
           "axis_scores": {
-            "value": 80.8,
+            "value": 85.2,
             "growth": 77.8,
             "timing": 78.0
           },
           "value": {
             "trailing_pe": {
               "score": 95,
-              "note": "PER非常に割安 (6.0)",
-              "value": 6.0484295
+              "note": "PER非常に割安 (6.1)",
+              "value": 6.0513854
             },
             "forward_pe": {
-              "score": 65,
-              "note": "予想PER やや割安 (14.0)",
-              "value": 14.013561
+              "score": 80,
+              "note": "予想PER割安 (11.1)",
+              "value": 11.129287
             },
             "pbr": {
               "score": 75,
-              "note": "PBR やや割安 (1.10)",
-              "value": 1.1038526
+              "note": "PBR やや割安 (1.12)",
+              "value": 1.1212329
             },
             "peg": {
               "score": 95,
@@ -557,8 +217,8 @@
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 339.00% (高め・要持続性確認)",
-              "value": 3.39
+              "note": "配当利回り 334.00% (高め・要持続性確認)",
+              "value": 3.34
             }
           },
           "growth": {
@@ -584,108 +244,448 @@
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +30.9%",
-              "current": 5208.0,
-              "target": 6818.8887
+              "note": "目標まで +27.2%",
+              "current": 5290.0,
+              "target": 6730.0
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 80,
-              "note": "52週下半分 (高値から-22.0%)",
-              "low": 4400.0,
+              "note": "52週下半分 (高値から-20.8%)",
+              "low": 4455.0,
               "high": 6680.0,
-              "current": 5208.0
+              "current": 5290.0
             },
             "return_6m": {
               "score": 75,
-              "note": "6ヶ月 -14.0%",
-              "value": -0.13998634103390473
+              "note": "6ヶ月 -16.9%",
+              "value": -0.16887714196571602
             }
           },
           "market": "JP"
         },
         {
-          "ticker": "1801.T",
-          "name": "TAISEI CORP",
-          "sector": "Industrials",
-          "industry": "Engineering & Construction",
-          "price": 11765.0,
-          "market_cap": 1917530669056,
+          "ticker": "5020.T",
+          "name": "ENEOS HOLDINGS INC",
+          "sector": "Energy",
+          "industry": "Oil & Gas Refining & Marketing",
+          "price": 1195.5,
+          "market_cap": 3121704599552,
           "currency": "JPY",
-          "total_score": 78.3,
+          "total_score": 80.0,
           "axis_scores": {
-            "value": 68.8,
-            "growth": 83.0,
-            "timing": 88.0
+            "value": 88.2,
+            "growth": 75.8,
+            "timing": 72.0
           },
           "value": {
             "trailing_pe": {
-              "score": 85,
-              "note": "PER割安 (10.4)",
-              "value": 10.438386
+              "score": 95,
+              "note": "PER非常に割安 (4.5)",
+              "value": 4.539586
             },
             "forward_pe": {
-              "score": 45,
-              "note": "予想PER 平均 (24.7)",
-              "value": 24.716387
+              "score": 80,
+              "note": "予想PER割安 (12.0)",
+              "value": 12.018699
             },
             "pbr": {
-              "score": 55,
-              "note": "PBR 平均 (1.98)",
-              "value": 1.9761587
+              "score": 90,
+              "note": "PBR割安(資産割れ 0.83)",
+              "value": 0.8349461
             },
             "peg": {
               "score": 95,
-              "note": "PEG非常に割安 (0.43)",
-              "value": 0.43
+              "note": "PEG非常に割安 (0.19)",
+              "value": 0.19
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 367.00% (高め・要持続性確認)",
-              "value": 3.67
+              "note": "配当利回り 324.00% (高め・要持続性確認)",
+              "value": 3.24
             }
           },
           "growth": {
             "revenue_growth": {
               "score": 85,
-              "note": "売上成長 +18.6%",
-              "value": 0.186
+              "note": "売上成長 +19.2%",
+              "value": 0.192
             },
             "earnings_growth": {
-              "score": 95,
-              "note": "利益成長 +52.1% (急成長)",
-              "value": 0.521
+              "score": 75,
+              "note": "利益成長 +24.1%",
+              "value": 0.241
             },
             "roe": {
               "score": 85,
-              "note": "ROE 19.9% (高効率)",
-              "value": 0.19931999
+              "note": "ROE 19.6% (高効率)",
+              "value": 0.19625
             },
             "operating_margin": {
-              "score": 60,
-              "note": "営業利益率 9.3%",
-              "value": 0.09278
+              "score": 45,
+              "note": "営業利益率 6.6%",
+              "value": 0.065749995
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +35.1%",
-              "current": 11765.0,
-              "target": 15888.889
+              "note": "目標まで +36.9%",
+              "current": 1195.5,
+              "target": 1636.6666
+            }
+          },
+          "timing": {
+            "fifty_two_week_position": {
+              "score": 80,
+              "note": "52週下半分 (高値から-23.0%)",
+              "low": 1093.0,
+              "high": 1552.5,
+              "current": 1195.5
+            },
+            "return_6m": {
+              "score": 60,
+              "note": "6ヶ月 -3.2%",
+              "value": -0.03186954906550321
+            }
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "5802.T",
+          "name": "SUMITOMO ELECTRIC INDUSTRIES",
+          "sector": "Consumer Cyclical",
+          "industry": "Auto Parts",
+          "price": 1576.0,
+          "market_cap": 4917556674560,
+          "currency": "JPY",
+          "total_score": 80.0,
+          "axis_scores": {
+            "value": 78.2,
+            "growth": 82.8,
+            "timing": 78.0
+          },
+          "value": {
+            "trailing_pe": {
+              "score": 70,
+              "note": "PER やや割安 (15.8)",
+              "value": 15.788419
+            },
+            "forward_pe": {
+              "score": 95,
+              "note": "予想PER非常に割安 (7.1)",
+              "value": 7.130254
+            },
+            "pbr": {
+              "score": 55,
+              "note": "PBR 平均 (1.71)",
+              "value": 1.7097559
+            },
+            "peg": {
+              "score": 85,
+              "note": "PEG割安 (0.80)",
+              "value": 0.8
+            },
+            "dividend": {
+              "score": 70,
+              "note": "配当利回り 296.00% (高め・要持続性確認)",
+              "value": 2.96
+            }
+          },
+          "growth": {
+            "revenue_growth": {
+              "score": 85,
+              "note": "売上成長 +17.1%",
+              "value": 0.171
+            },
+            "earnings_growth": {
+              "score": 85,
+              "note": "利益成長 +48.0%",
+              "value": 0.48
+            },
+            "roe": {
+              "score": 85,
+              "note": "ROE 16.2% (高効率)",
+              "value": 0.16233999
+            },
+            "operating_margin": {
+              "score": 60,
+              "note": "営業利益率 8.8%",
+              "value": 0.0881
+            },
+            "target_upside": {
+              "score": 95,
+              "note": "目標まで +61.2% (大幅上振れ余地)",
+              "current": 1576.0,
+              "target": 2541.0
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 90,
-              "note": "52週下位20%圏 (高値から-43.1%)",
-              "low": 10325.0,
-              "high": 20680.0,
-              "current": 11765.0
+              "note": "52週下位20%圏 (高値から-57.5%)",
+              "low": 1220.0,
+              "high": 3712.5,
+              "current": 1576.0
             },
             "return_6m": {
+              "score": 60,
+              "note": "6ヶ月 -52.9% (大幅下落・要因確認)",
+              "value": -0.5289690455278154
+            }
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "1605.T",
+          "name": "INPEX CORPORATION",
+          "sector": "Energy",
+          "industry": "Oil & Gas E&P",
+          "price": 3299.0,
+          "market_cap": 3709839081472,
+          "currency": "JPY",
+          "total_score": 79.2,
+          "axis_scores": {
+            "value": 88.2,
+            "growth": 70.8,
+            "timing": 78.0
+          },
+          "value": {
+            "trailing_pe": {
+              "score": 95,
+              "note": "PER非常に割安 (7.6)",
+              "value": 7.561831
+            },
+            "forward_pe": {
+              "score": 80,
+              "note": "予想PER割安 (12.3)",
+              "value": 12.291356
+            },
+            "pbr": {
+              "score": 90,
+              "note": "PBR割安(資産割れ 0.77)",
+              "value": 0.7653067
+            },
+            "peg": {
+              "score": 95,
+              "note": "PEG非常に割安 (0.22)",
+              "value": 0.22
+            },
+            "dividend": {
+              "score": 70,
+              "note": "配当利回り 344.00% (高め・要持続性確認)",
+              "value": 3.44
+            }
+          },
+          "growth": {
+            "revenue_growth": {
+              "score": 30,
+              "note": "売上 -9.1% (減少)",
+              "value": -0.091
+            },
+            "earnings_growth": {
+              "score": 95,
+              "note": "利益成長 +113.3% (急成長)",
+              "value": 1.133
+            },
+            "roe": {
+              "score": 70,
+              "note": "ROE 11.2%",
+              "value": 0.1117
+            },
+            "operating_margin": {
+              "score": 90,
+              "note": "営業利益率 54.0% (高収益体質)",
+              "value": 0.54018
+            },
+            "target_upside": {
+              "score": 80,
+              "note": "目標まで +22.8%",
+              "current": 3299.0,
+              "target": 4050.0
+            }
+          },
+          "timing": {
+            "fifty_two_week_position": {
+              "score": 90,
+              "note": "52週下位20%圏 (高値から-33.4%)",
+              "low": 3020.0,
+              "high": 4955.0,
+              "current": 3299.0
+            },
+            "return_6m": {
+              "score": 60,
+              "note": "6ヶ月 -2.7%",
+              "value": -0.026952487122302138
+            }
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "5801.T",
+          "name": "FURUKAWA ELECTRIC CO",
+          "sector": "Industrials",
+          "industry": "Electrical Equipment & Parts",
+          "price": 2223.0,
+          "market_cap": 1564298182656,
+          "currency": "JPY",
+          "total_score": 79.1,
+          "axis_scores": {
+            "value": 76.8,
+            "growth": 85.0,
+            "timing": 72.0
+          },
+          "value": {
+            "trailing_pe": {
+              "score": 70,
+              "note": "PER やや割安 (13.1)",
+              "value": 13.107311
+            },
+            "forward_pe": {
+              "score": 95,
+              "note": "予想PER非常に割安 (7.5)",
+              "value": 7.4959536
+            },
+            "pbr": {
+              "score": 35,
+              "note": "PBR やや割高 (3.44)",
+              "value": 3.4387226
+            },
+            "peg": {
+              "score": 95,
+              "note": "PEG非常に割安 (0.25)",
+              "value": 0.25
+            },
+            "dividend": {
+              "score": 70,
+              "note": "配当利回り 103.00% (高め・要持続性確認)",
+              "value": 1.03
+            }
+          },
+          "growth": {
+            "revenue_growth": {
               "score": 85,
-              "note": "6ヶ月 -21.1% (調整局面)",
-              "value": -0.2108300722992208
+              "note": "売上成長 +17.5%",
+              "value": 0.175
+            },
+            "earnings_growth": {
+              "score": 95,
+              "note": "利益成長 +369.3% (急成長)",
+              "value": 3.693
+            },
+            "roe": {
+              "score": 95,
+              "note": "ROE 28.4% (非常に高効率)",
+              "value": 0.2845
+            },
+            "operating_margin": {
+              "score": 45,
+              "note": "営業利益率 7.1%",
+              "value": 0.07118
+            },
+            "target_upside": {
+              "score": 95,
+              "note": "目標まで +55.3% (大幅上振れ余地)",
+              "current": 2223.0,
+              "target": 3452.2222
+            }
+          },
+          "timing": {
+            "fifty_two_week_position": {
+              "score": 80,
+              "note": "52週下半分 (高値から-64.4%)",
+              "low": 951.7,
+              "high": 6241.0,
+              "current": 2223.0
+            },
+            "return_6m": {
+              "score": 60,
+              "note": "6ヶ月 -61.6% (大幅下落・要因確認)",
+              "value": -0.6156070152354647
+            }
+          },
+          "market": "JP"
+        },
+        {
+          "ticker": "7261.T",
+          "name": "MAZDA MOTOR CORP",
+          "sector": "Consumer Cyclical",
+          "industry": "Auto Manufacturers",
+          "price": 993.0,
+          "market_cap": 626659098624,
+          "currency": "JPY",
+          "total_score": 75.8,
+          "axis_scores": {
+            "value": 87.2,
+            "growth": 60.2,
+            "timing": 84.0
+          },
+          "value": {
+            "trailing_pe": {
+              "score": 95,
+              "note": "PER非常に割安 (5.0)",
+              "value": 5.0283575
+            },
+            "forward_pe": {
+              "score": 95,
+              "note": "予想PER非常に割安 (3.6)",
+              "value": 3.6227653
+            },
+            "pbr": {
+              "score": 75,
+              "note": "PBR大幅割安 (要注意 0.33)",
+              "value": 0.32735264
+            },
+            "peg": {
+              "score": 85,
+              "note": "PEG割安 (0.64)",
+              "value": 0.64
+            },
+            "dividend": {
+              "score": 70,
+              "note": "配当利回り 555.00% (高め・要持続性確認)",
+              "value": 5.55
+            }
+          },
+          "growth": {
+            "revenue_growth": {
+              "score": 85,
+              "note": "売上成長 +23.2%",
+              "value": 0.232
+            },
+            "earnings_growth": {
+              "score": 50,
+              "note": "利益成長率取得不可",
+              "value": null
+            },
+            "roe": {
+              "score": 50,
+              "note": "ROE 6.8%",
+              "value": 0.0681
+            },
+            "operating_margin": {
+              "score": 45,
+              "note": "営業利益率 3.1%",
+              "value": 0.03066
+            },
+            "target_upside": {
+              "score": 65,
+              "note": "目標まで +18.6%",
+              "current": 993.0,
+              "target": 1177.8572
+            }
+          },
+          "timing": {
+            "fifty_two_week_position": {
+              "score": 90,
+              "note": "52週下位20%圏 (高値から-28.8%)",
+              "low": 970.4,
+              "high": 1395.0,
+              "current": 993.0
+            },
+            "return_6m": {
+              "score": 75,
+              "note": "6ヶ月 -7.8%",
+              "value": -0.07776415181721019
             }
           },
           "market": "JP"
@@ -695,30 +695,30 @@
           "name": "NOMURA HOLDINGS INC.",
           "sector": "Financial Services",
           "industry": "Capital Markets",
-          "price": 1353.0,
-          "market_cap": 3954265554944,
+          "price": 1398.0,
+          "market_cap": 4085782151168,
           "currency": "JPY",
-          "total_score": 77.7,
+          "total_score": 75.3,
           "axis_scores": {
             "value": 78.8,
             "growth": 79.5,
-            "timing": 72.0
+            "timing": 60.0
           },
           "value": {
             "trailing_pe": {
               "score": 85,
-              "note": "PER割安 (9.8)",
-              "value": 9.841432
+              "note": "PER割安 (10.2)",
+              "value": 10.168752
             },
             "forward_pe": {
               "score": 65,
-              "note": "予想PER やや割安 (14.9)",
-              "value": 14.876307
+              "note": "予想PER やや割安 (15.4)",
+              "value": 15.371083
             },
             "pbr": {
               "score": 75,
-              "note": "PBR やや割安 (1.05)",
-              "value": 1.0474008
+              "note": "PBR やや割安 (1.08)",
+              "value": 1.0822368
             },
             "peg": {
               "score": 95,
@@ -727,8 +727,8 @@
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 517.00% (高め・要持続性確認)",
-              "value": 5.17
+              "note": "配当利回り 508.00% (高め・要持続性確認)",
+              "value": 5.08
             }
           },
           "growth": {
@@ -754,108 +754,108 @@
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +29.8%",
-              "current": 1353.0,
-              "target": 1755.7142
+              "note": "目標まで +25.2%",
+              "current": 1398.0,
+              "target": 1750.0
             }
           },
           "timing": {
             "fifty_two_week_position": {
-              "score": 80,
-              "note": "52週下半分 (高値から-19.8%)",
+              "score": 60,
+              "note": "52週中位 (高値から-17.2%)",
               "low": 1145.0,
               "high": 1688.0,
-              "current": 1353.0
+              "current": 1398.0
             },
             "return_6m": {
               "score": 60,
-              "note": "6ヶ月 -2.2%",
-              "value": -0.021672026660064292
+              "note": "6ヶ月 -0.5%",
+              "value": -0.004966645177321816
             }
           },
           "market": "JP"
         },
         {
-          "ticker": "7261.T",
-          "name": "MAZDA MOTOR CORP",
-          "sector": "Consumer Cyclical",
-          "industry": "Auto Manufacturers",
-          "price": 1039.5,
-          "market_cap": 656004153344,
+          "ticker": "1801.T",
+          "name": "TAISEI CORP",
+          "sector": "Industrials",
+          "industry": "Engineering & Construction",
+          "price": 12250.0,
+          "market_cap": 1994305044480,
           "currency": "JPY",
-          "total_score": 76.7,
+          "total_score": 74.5,
           "axis_scores": {
-            "value": 87.2,
-            "growth": 62.5,
+            "value": 61.2,
+            "growth": 83.0,
             "timing": 84.0
           },
           "value": {
             "trailing_pe": {
-              "score": 95,
-              "note": "PER非常に割安 (5.3)",
-              "value": 5.2638245
+              "score": 85,
+              "note": "PER割安 (10.9)",
+              "value": 10.868697
             },
             "forward_pe": {
-              "score": 95,
-              "note": "予想PER非常に割安 (3.8)",
-              "value": 3.7924113
+              "score": 20,
+              "note": "予想PER割高 (25.7)",
+              "value": 25.735294
             },
             "pbr": {
-              "score": 75,
-              "note": "PBR大幅割安 (要注意 0.34)",
-              "value": 0.34268183
+              "score": 55,
+              "note": "PBR 平均 (2.06)",
+              "value": 2.0576239
             },
             "peg": {
-              "score": 85,
-              "note": "PEG割安 (0.65)",
-              "value": 0.65
+              "score": 95,
+              "note": "PEG非常に割安 (0.45)",
+              "value": 0.45
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 549.00% (高め・要持続性確認)",
-              "value": 5.49
+              "note": "配当利回り 348.00% (高め・要持続性確認)",
+              "value": 3.48
             }
           },
           "growth": {
             "revenue_growth": {
               "score": 85,
-              "note": "売上成長 +23.2%",
-              "value": 0.232
+              "note": "売上成長 +18.6%",
+              "value": 0.186
             },
             "earnings_growth": {
-              "score": 50,
-              "note": "利益成長率取得不可",
-              "value": null
+              "score": 95,
+              "note": "利益成長 +52.1% (急成長)",
+              "value": 0.521
             },
             "roe": {
-              "score": 50,
-              "note": "ROE 6.8%",
-              "value": 0.0681
+              "score": 85,
+              "note": "ROE 19.9% (高効率)",
+              "value": 0.19931999
             },
             "operating_margin": {
-              "score": 45,
-              "note": "営業利益率 3.1%",
-              "value": 0.03066
+              "score": 60,
+              "note": "営業利益率 9.3%",
+              "value": 0.09278
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +21.2%",
-              "current": 1039.5,
-              "target": 1260.0
+              "note": "目標まで +28.4%",
+              "current": 12250.0,
+              "target": 15733.333
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 90,
-              "note": "52週下位20%圏 (高値から-25.5%)",
-              "low": 978.5,
-              "high": 1395.0,
-              "current": 1039.5
+              "note": "52週下位20%圏 (高値から-40.8%)",
+              "low": 10325.0,
+              "high": 20680.0,
+              "current": 12250.0
             },
             "return_6m": {
               "score": 75,
-              "note": "6ヶ月 -10.2%",
-              "value": -0.10152474984482185
+              "note": "6ヶ月 -16.0%",
+              "value": -0.1600188808256029
             }
           },
           "market": "JP"
@@ -870,30 +870,30 @@
           "name": "Occidental Petroleum Corporatio",
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
-          "price": 50.11,
-          "market_cap": 50104725504,
+          "price": 50.14,
+          "market_cap": 50134720512,
           "currency": "USD",
-          "total_score": 84.5,
+          "total_score": 83.3,
           "axis_scores": {
             "value": 87.8,
             "growth": 84.5,
-            "timing": 78.0
+            "timing": 72.0
           },
           "value": {
             "trailing_pe": {
               "score": 85,
               "note": "PER割安 (11.2)",
-              "value": 11.160357
+              "value": 11.167038
             },
             "forward_pe": {
               "score": 95,
-              "note": "予想PER非常に割安 (9.6)",
-              "value": 9.553242
+              "note": "予想PER非常に割安 (9.7)",
+              "value": 9.702688
             },
             "pbr": {
               "score": 75,
               "note": "PBR やや割安 (1.44)",
-              "value": 1.4363517
+              "value": 1.4372115
             },
             "peg": {
               "score": 95,
@@ -902,8 +902,8 @@
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 224.00% (高め・要持続性確認)",
-              "value": 2.24
+              "note": "配当利回り 227.00% (高め・要持続性確認)",
+              "value": 2.27
             }
           },
           "growth": {
@@ -929,23 +929,23 @@
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +39.8%",
-              "current": 50.11,
-              "target": 70.03571
+              "note": "目標まで +38.7%",
+              "current": 50.14,
+              "target": 69.53571
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 80,
               "note": "52週下半分 (高値から-25.7%)",
-              "low": 38.8,
+              "low": 39.45,
               "high": 67.45,
-              "current": 50.11
+              "current": 50.14
             },
             "return_6m": {
-              "score": 75,
-              "note": "6ヶ月 -10.5%",
-              "value": -0.10505169545434134
+              "score": 60,
+              "note": "6ヶ月 -2.6%",
+              "value": -0.026333277602391125
             }
           },
           "market": "US"
@@ -955,40 +955,40 @@
           "name": "Western Digital Corporation",
           "sector": "Technology",
           "industry": "Computer Hardware",
-          "price": 303.89,
-          "market_cap": 113753104384,
+          "price": 365.1,
+          "market_cap": 136665423872,
           "currency": "USD",
-          "total_score": 82.4,
+          "total_score": 81.2,
           "axis_scores": {
-            "value": 75.8,
+            "value": 72.8,
             "growth": 94.2,
             "timing": 72.0
           },
           "value": {
             "trailing_pe": {
-              "score": 85,
-              "note": "PER割安 (10.7)",
-              "value": 10.689061
+              "score": 70,
+              "note": "PER やや割安 (13.4)",
+              "value": 13.36873
             },
             "forward_pe": {
               "score": 95,
-              "note": "予想PER非常に割安 (7.7)",
-              "value": 7.655601
+              "note": "予想PER非常に割安 (9.2)",
+              "value": 9.197604
             },
             "pbr": {
               "score": 15,
-              "note": "PBR割高 (12.16)",
-              "value": 12.158031
+              "note": "PBR割高 (14.61)",
+              "value": 14.606921
             },
             "peg": {
               "score": 95,
-              "note": "PEG非常に割安 (0.25)",
-              "value": 0.25
+              "note": "PEG非常に割安 (0.31)",
+              "value": 0.31
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 23.00% (高め・要持続性確認)",
-              "value": 0.23
+              "note": "配当利回り 18.00% (高め・要持続性確認)",
+              "value": 0.18
             }
           },
           "growth": {
@@ -1014,278 +1014,108 @@
             },
             "target_upside": {
               "score": 95,
-              "note": "目標まで +87.4% (大幅上振れ余地)",
-              "current": 303.89,
+              "note": "目標まで +56.0% (大幅上振れ余地)",
+              "current": 365.1,
               "target": 569.5
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 80,
-              "note": "52週下半分 (高値から-62.0%)",
-              "low": 165.47,
+              "note": "52週下半分 (高値から-54.4%)",
+              "low": 171.26,
               "high": 799.87,
-              "current": 303.89
+              "current": 365.1
             },
             "return_6m": {
               "score": 60,
-              "note": "6ヶ月 -46.0% (大幅下落・要因確認)",
-              "value": -0.45970377397413165
+              "note": "6ヶ月 -50.1% (大幅下落・要因確認)",
+              "value": -0.5012269213791415
             }
           },
           "market": "US"
         },
         {
-          "ticker": "EOG",
-          "name": "EOG Resources, Inc.",
-          "sector": "Energy",
-          "industry": "Oil & Gas E&P",
-          "price": 140.0,
-          "market_cap": 72587788288,
-          "currency": "USD",
-          "total_score": 81.4,
-          "axis_scores": {
-            "value": 83.8,
-            "growth": 89.8,
-            "timing": 60.0
-          },
-          "value": {
-            "trailing_pe": {
-              "score": 85,
-              "note": "PER割安 (9.0)",
-              "value": 9.038089
-            },
-            "forward_pe": {
-              "score": 95,
-              "note": "予想PER非常に割安 (8.4)",
-              "value": 8.368056
-            },
-            "pbr": {
-              "score": 55,
-              "note": "PBR 平均 (2.20)",
-              "value": 2.199045
-            },
-            "peg": {
-              "score": 95,
-              "note": "PEG非常に割安 (0.37)",
-              "value": 0.37
-            },
-            "dividend": {
-              "score": 70,
-              "note": "配当利回り 314.00% (高め・要持続性確認)",
-              "value": 3.14
-            }
-          },
-          "growth": {
-            "revenue_growth": {
-              "score": 95,
-              "note": "売上成長 +42.7% (急成長)",
-              "value": 0.427
-            },
-            "earnings_growth": {
-              "score": 95,
-              "note": "利益成長 +97.4% (急成長)",
-              "value": 0.974
-            },
-            "roe": {
-              "score": 95,
-              "note": "ROE 25.8% (非常に高効率)",
-              "value": 0.25829
-            },
-            "operating_margin": {
-              "score": 90,
-              "note": "営業利益率 35.5% (高収益体質)",
-              "value": 0.3547
-            },
-            "target_upside": {
-              "score": 65,
-              "note": "目標まで +18.7%",
-              "current": 140.0,
-              "target": 166.2
-            }
-          },
-          "timing": {
-            "fifty_two_week_position": {
-              "score": 60,
-              "note": "52週中位 (高値から-15.6%)",
-              "low": 101.59,
-              "high": 165.93,
-              "current": 140.0
-            },
-            "return_6m": {
-              "score": 60,
-              "note": "6ヶ月 +3.9%",
-              "value": 0.03906293353083945
-            }
-          },
-          "market": "US"
-        },
-        {
-          "ticker": "WFC",
-          "name": "Wells Fargo & Company",
+          "ticker": "PNC",
+          "name": "PNC Financial Services Group, I",
           "sector": "Financial Services",
-          "industry": "Banks - Diversified",
-          "price": 75.61,
-          "market_cap": 226969911296,
+          "industry": "Banks - Regional",
+          "price": 199.09,
+          "market_cap": 78994530304,
           "currency": "USD",
-          "total_score": 79.7,
+          "total_score": 79.2,
           "axis_scores": {
-            "value": 85.2,
-            "growth": 72.0,
+            "value": 80.2,
+            "growth": 75.8,
             "timing": 84.0
           },
           "value": {
             "trailing_pe": {
               "score": 85,
               "note": "PER割安 (10.6)",
-              "value": 10.604488
+              "value": 10.601171
             },
             "forward_pe": {
               "score": 95,
-              "note": "予想PER非常に割安 (9.5)",
-              "value": 9.462831
+              "note": "予想PER非常に割安 (9.3)",
+              "value": 9.323944
             },
             "pbr": {
               "score": 75,
-              "note": "PBR やや割安 (1.43)",
-              "value": 1.4304363
+              "note": "PBR やや割安 (1.40)",
+              "value": 1.4004939
             },
             "peg": {
-              "score": 85,
-              "note": "PEG割安 (0.98)",
-              "value": 0.98
+              "score": 65,
+              "note": "PEG 適正 (1.39)",
+              "value": 1.39
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 265.00% (高め・要持続性確認)",
-              "value": 2.65
+              "note": "配当利回り 408.00% (高め・要持続性確認)",
+              "value": 4.08
             }
           },
           "growth": {
             "revenue_growth": {
-              "score": 55,
-              "note": "売上成長 +0.4% (微増)",
-              "value": 0.004
+              "score": 70,
+              "note": "売上成長 +10.9%",
+              "value": 0.109
             },
             "earnings_growth": {
               "score": 75,
-              "note": "利益成長 +12.7%",
-              "value": 0.127
+              "note": "利益成長 +14.3%",
+              "value": 0.143
             },
             "roe": {
               "score": 70,
-              "note": "ROE 12.9%",
-              "value": 0.1291
+              "note": "ROE 13.1%",
+              "value": 0.13104
             },
             "operating_margin": {
               "score": 90,
-              "note": "営業利益率 32.9% (高収益体質)",
-              "value": 0.32911
+              "note": "営業利益率 39.0% (高収益体質)",
+              "value": 0.38983002
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +28.0%",
-              "current": 75.61,
-              "target": 96.8
+              "note": "目標まで +30.4%",
+              "current": 199.09,
+              "target": 259.5238
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 90,
-              "note": "52週下位20%圏 (高値から-22.7%)",
-              "low": 72.78,
-              "high": 97.76,
-              "current": 75.61
+              "note": "52週下位20%圏 (高値から-23.1%)",
+              "low": 188.7,
+              "high": 258.96,
+              "current": 199.09
             },
             "return_6m": {
               "score": 75,
-              "note": "6ヶ月 -8.6%",
-              "value": -0.08640721128065187
-            }
-          },
-          "market": "US"
-        },
-        {
-          "ticker": "DELL",
-          "name": "Dell Technologies Inc.",
-          "sector": "Technology",
-          "industry": "Computer Hardware",
-          "price": 300.8,
-          "market_cap": 187558461440,
-          "currency": "USD",
-          "total_score": 78.6,
-          "axis_scores": {
-            "value": 74.8,
-            "growth": 80.8,
-            "timing": 82.0
-          },
-          "value": {
-            "trailing_pe": {
-              "score": 70,
-              "note": "PER やや割安 (12.7)",
-              "value": 12.681281
-            },
-            "forward_pe": {
-              "score": 95,
-              "note": "予想PER非常に割安 (8.6)",
-              "value": 8.648274
-            },
-            "pbr": {
-              "score": 25,
-              "note": "PBR異常 (-418.94)",
-              "value": -418.9415
-            },
-            "peg": {
-              "score": 95,
-              "note": "PEG非常に割安 (0.47)",
-              "value": 0.47
-            },
-            "dividend": {
-              "score": 70,
-              "note": "配当利回り 84.00% (高め・要持続性確認)",
-              "value": 0.84
-            }
-          },
-          "growth": {
-            "revenue_growth": {
-              "score": 95,
-              "note": "売上成長 +103.4% (急成長)",
-              "value": 1.034
-            },
-            "earnings_growth": {
-              "score": 95,
-              "note": "利益成長 +286.8% (急成長)",
-              "value": 2.868
-            },
-            "roe": {
-              "score": 50,
-              "note": "ROE取得不可",
-              "value": null
-            },
-            "operating_margin": {
-              "score": 60,
-              "note": "営業利益率 11.3%",
-              "value": 0.11321
-            },
-            "target_upside": {
-              "score": 95,
-              "note": "目標まで +58.7% (大幅上振れ余地)",
-              "current": 300.8,
-              "target": 477.24
-            }
-          },
-          "timing": {
-            "fifty_two_week_position": {
-              "score": 80,
-              "note": "52週下半分 (高値から-49.5%)",
-              "low": 110.22,
-              "high": 595.51,
-              "current": 300.8
-            },
-            "return_6m": {
-              "score": 85,
-              "note": "6ヶ月 -23.7% (調整局面)",
-              "value": -0.23726676217778342
+              "note": "6ヶ月 -13.7%",
+              "value": -0.13713631270256288
             }
           },
           "market": "US"
@@ -1295,40 +1125,40 @@
           "name": "Eastman Chemical Company",
           "sector": "Basic Materials",
           "industry": "Specialty Chemicals",
-          "price": 56.18,
-          "market_cap": 6422870016,
+          "price": 54.54,
+          "market_cap": 6235374080,
           "currency": "USD",
-          "total_score": 77.8,
+          "total_score": 79.0,
           "axis_scores": {
-            "value": 80.2,
+            "value": 83.2,
             "growth": 76.2,
             "timing": 76.0
           },
           "value": {
             "trailing_pe": {
               "score": 85,
-              "note": "PER割安 (9.9)",
-              "value": 9.925796
+              "note": "PER割安 (9.7)",
+              "value": 9.704627
             },
             "forward_pe": {
               "score": 95,
-              "note": "予想PER非常に割安 (8.6)",
-              "value": 8.647161
+              "note": "予想PER非常に割安 (8.4)",
+              "value": 8.436116
             },
             "pbr": {
-              "score": 75,
-              "note": "PBR やや割安 (1.02)",
-              "value": 1.023427
+              "score": 90,
+              "note": "PBR割安(資産割れ 0.99)",
+              "value": 0.9935512
             },
             "peg": {
               "score": 65,
-              "note": "PEG 適正 (1.16)",
-              "value": 1.16
+              "note": "PEG 適正 (1.13)",
+              "value": 1.13
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 605.00% (高め・要持続性確認)",
-              "value": 6.05
+              "note": "配当利回り 625.00% (高め・要持続性確認)",
+              "value": 6.25
             }
           },
           "growth": {
@@ -1354,23 +1184,108 @@
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +31.7%",
-              "current": 56.18,
-              "target": 74.0
+              "note": "目標まで +33.0%",
+              "current": 54.54,
+              "target": 72.5625
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 70,
-              "note": "52週安値圏 (高値から-32.7%、業績悪化リスク要確認)",
-              "low": 56.02,
+              "note": "52週安値圏 (高値から-34.7%、業績悪化リスク要確認)",
+              "low": 53.25,
               "high": 83.47,
-              "current": 56.18
+              "current": 54.54
             },
             "return_6m": {
               "score": 85,
-              "note": "6ヶ月 -23.5% (調整局面)",
-              "value": -0.23509968101907697
+              "note": "6ヶ月 -22.1% (調整局面)",
+              "value": -0.22066473886037763
+            }
+          },
+          "market": "US"
+        },
+        {
+          "ticker": "EOG",
+          "name": "EOG Resources, Inc.",
+          "sector": "Energy",
+          "industry": "Oil & Gas E&P",
+          "price": 141.44,
+          "market_cap": 73334407168,
+          "currency": "USD",
+          "total_score": 79.0,
+          "axis_scores": {
+            "value": 83.8,
+            "growth": 89.8,
+            "timing": 48.0
+          },
+          "value": {
+            "trailing_pe": {
+              "score": 85,
+              "note": "PER割安 (9.1)",
+              "value": 9.131053
+            },
+            "forward_pe": {
+              "score": 95,
+              "note": "予想PER非常に割安 (8.5)",
+              "value": 8.454127
+            },
+            "pbr": {
+              "score": 55,
+              "note": "PBR 平均 (2.22)",
+              "value": 2.2216637
+            },
+            "peg": {
+              "score": 95,
+              "note": "PEG非常に割安 (0.37)",
+              "value": 0.37
+            },
+            "dividend": {
+              "score": 70,
+              "note": "配当利回り 317.00% (高め・要持続性確認)",
+              "value": 3.17
+            }
+          },
+          "growth": {
+            "revenue_growth": {
+              "score": 95,
+              "note": "売上成長 +42.7% (急成長)",
+              "value": 0.427
+            },
+            "earnings_growth": {
+              "score": 95,
+              "note": "利益成長 +97.4% (急成長)",
+              "value": 0.974
+            },
+            "roe": {
+              "score": 95,
+              "note": "ROE 25.8% (非常に高効率)",
+              "value": 0.25829
+            },
+            "operating_margin": {
+              "score": 90,
+              "note": "営業利益率 35.5% (高収益体質)",
+              "value": 0.3547
+            },
+            "target_upside": {
+              "score": 65,
+              "note": "目標まで +16.6%",
+              "current": 141.44,
+              "target": 164.93333
+            }
+          },
+          "timing": {
+            "fifty_two_week_position": {
+              "score": 40,
+              "note": "52週上位40% (高値から-14.8%)",
+              "low": 102.28,
+              "high": 165.93,
+              "current": 141.44
+            },
+            "return_6m": {
+              "score": 60,
+              "note": "6ヶ月 +8.0%",
+              "value": 0.07993971526928911
             }
           },
           "market": "US"
@@ -1380,30 +1295,30 @@
           "name": "Affirm Holdings, Inc.",
           "sector": "Financial Services",
           "industry": "Credit Services",
-          "price": 66.17,
-          "market_cap": 22432552960,
+          "price": 68.31,
+          "market_cap": 23158042624,
           "currency": "USD",
-          "total_score": 77.6,
+          "total_score": 77.2,
           "axis_scores": {
-            "value": 74.2,
+            "value": 70.2,
             "growth": 89.8,
-            "timing": 60.0
+            "timing": 66.0
           },
           "value": {
             "trailing_pe": {
               "score": 85,
-              "note": "PER割安 (11.5)",
-              "value": 11.467937
+              "note": "PER割安 (11.9)",
+              "value": 11.900697
             },
             "forward_pe": {
               "score": 80,
-              "note": "予想PER割安 (13.6)",
-              "value": 13.551262
+              "note": "予想PER割安 (14.0)",
+              "value": 13.989523
             },
             "pbr": {
-              "score": 35,
-              "note": "PBR やや割高 (3.90)",
-              "value": 3.8994637
+              "score": 15,
+              "note": "PBR割高 (4.03)",
+              "value": 4.025576
             },
             "peg": {
               "score": 95,
@@ -1439,108 +1354,23 @@
             },
             "target_upside": {
               "score": 95,
-              "note": "目標まで +45.5% (大幅上振れ余地)",
-              "current": 66.17,
-              "target": 96.29212
+              "note": "目標まで +40.3% (大幅上振れ余地)",
+              "current": 68.31,
+              "target": 95.83758
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 60,
-              "note": "52週中位 (高値から-26.8%)",
+              "note": "52週中位 (高値から-24.5%)",
               "low": 42.095,
               "high": 90.44,
-              "current": 66.17
-            },
-            "return_6m": {
-              "score": 60,
-              "note": "6ヶ月 +0.0%",
-              "value": 0.0
-            }
-          },
-          "market": "US"
-        },
-        {
-          "ticker": "TMUS",
-          "name": "T-Mobile US, Inc.",
-          "sector": "Communication Services",
-          "industry": "Telecom Services",
-          "price": 158.27,
-          "market_cap": 167651082240,
-          "currency": "USD",
-          "total_score": 77.3,
-          "axis_scores": {
-            "value": 72.2,
-            "growth": 79.0,
-            "timing": 84.0
-          },
-          "value": {
-            "trailing_pe": {
-              "score": 70,
-              "note": "PER やや割安 (15.6)",
-              "value": 15.593104
-            },
-            "forward_pe": {
-              "score": 80,
-              "note": "予想PER割安 (11.0)",
-              "value": 11.011267
-            },
-            "pbr": {
-              "score": 35,
-              "note": "PBR やや割高 (2.99)",
-              "value": 2.9874666
-            },
-            "peg": {
-              "score": 95,
-              "note": "PEG非常に割安 (0.49)",
-              "value": 0.49
-            },
-            "dividend": {
-              "score": 70,
-              "note": "配当利回り 296.00% (高め・要持続性確認)",
-              "value": 2.96
-            }
-          },
-          "growth": {
-            "revenue_growth": {
-              "score": 70,
-              "note": "売上成長 +7.4%",
-              "value": 0.074
-            },
-            "earnings_growth": {
-              "score": 85,
-              "note": "利益成長 +33.6%",
-              "value": 0.336
-            },
-            "roe": {
-              "score": 85,
-              "note": "ROE 19.4% (高効率)",
-              "value": 0.19354
-            },
-            "operating_margin": {
-              "score": 75,
-              "note": "営業利益率 22.7%",
-              "value": 0.22726
-            },
-            "target_upside": {
-              "score": 80,
-              "note": "目標まで +39.8%",
-              "current": 158.27,
-              "target": 221.2
-            }
-          },
-          "timing": {
-            "fifty_two_week_position": {
-              "score": 90,
-              "note": "52週下位20%圏 (高値から-29.6%)",
-              "low": 143.75,
-              "high": 224.75,
-              "current": 158.27
+              "current": 68.31
             },
             "return_6m": {
               "score": 75,
-              "note": "6ヶ月 -15.2%",
-              "value": -0.15227641176072515
+              "note": "6ヶ月 -5.4%",
+              "value": -0.05387811016719368
             }
           },
           "market": "US"
@@ -1550,8 +1380,8 @@
           "name": "Citigroup, Inc.",
           "sector": "Financial Services",
           "industry": "Banks - Diversified",
-          "price": 107.68,
-          "market_cap": 178232426496,
+          "price": 110.44,
+          "market_cap": 182800793600,
           "currency": "USD",
           "total_score": 77.1,
           "axis_scores": {
@@ -1562,28 +1392,28 @@
           "value": {
             "trailing_pe": {
               "score": 85,
-              "note": "PER割安 (10.5)",
-              "value": 10.495127
+              "note": "PER割安 (10.8)",
+              "value": 10.7641325
             },
             "forward_pe": {
               "score": 95,
-              "note": "予想PER非常に割安 (8.2)",
-              "value": 8.185213
+              "note": "予想PER非常に割安 (8.4)",
+              "value": 8.412233
             },
             "pbr": {
               "score": 90,
-              "note": "PBR割安(資産割れ 0.93)",
-              "value": 0.93140733
+              "note": "PBR割安(資産割れ 0.96)",
+              "value": 0.9552807
             },
             "peg": {
               "score": 20,
-              "note": "PEG割高 (5.04)",
-              "value": 5.04
+              "note": "PEG割高 (5.07)",
+              "value": 5.07
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 249.00% (高め・要持続性確認)",
-              "value": 2.49
+              "note": "配当利回り 248.00% (高め・要持続性確認)",
+              "value": 2.48
             }
           },
           "growth": {
@@ -1609,108 +1439,278 @@
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +38.2%",
-              "current": 107.68,
-              "target": 148.84782
+              "note": "目標まで +34.0%",
+              "current": 110.44,
+              "target": 148.02083
             }
           },
           "timing": {
             "fifty_two_week_position": {
               "score": 90,
-              "note": "52週下位20%圏 (高値から-27.2%)",
+              "note": "52週下位20%圏 (高値から-25.4%)",
               "low": 102.01,
               "high": 147.96,
-              "current": 107.68
+              "current": 110.44
             },
             "return_6m": {
               "score": 85,
-              "note": "6ヶ月 -22.2% (調整局面)",
-              "value": -0.22175506510337972
+              "note": "6ヶ月 -23.4% (調整局面)",
+              "value": -0.23380758924492984
             }
           },
           "market": "US"
         },
         {
-          "ticker": "VLO",
-          "name": "Valero Energy Corporation",
-          "sector": "Energy",
-          "industry": "Oil & Gas Refining & Marketing",
-          "price": 332.46,
-          "market_cap": 92717907968,
+          "ticker": "WFC",
+          "name": "Wells Fargo & Company",
+          "sector": "Financial Services",
+          "industry": "Banks - Diversified",
+          "price": 78.4,
+          "market_cap": 235345068032,
           "currency": "USD",
-          "total_score": 77.1,
+          "total_score": 76.5,
           "axis_scores": {
-            "value": 79.2,
-            "growth": 87.5,
-            "timing": 52.0
+            "value": 80.2,
+            "growth": 72.0,
+            "timing": 78.0
           },
           "value": {
             "trailing_pe": {
-              "score": 95,
-              "note": "PER非常に割安 (7.6)",
-              "value": 7.561064
+              "score": 85,
+              "note": "PER割安 (11.0)",
+              "value": 10.995792
             },
             "forward_pe": {
               "score": 95,
-              "note": "予想PER非常に割安 (6.5)",
-              "value": 6.490456
+              "note": "予想PER非常に割安 (9.8)",
+              "value": 9.812008
             },
             "pbr": {
-              "score": 35,
-              "note": "PBR やや割高 (3.31)",
-              "value": 3.3144577
+              "score": 75,
+              "note": "PBR やや割安 (1.48)",
+              "value": 1.4832191
             },
             "peg": {
-              "score": 85,
-              "note": "PEG割安 (0.52)",
-              "value": 0.52
+              "score": 65,
+              "note": "PEG 適正 (1.00)",
+              "value": 1.0
             },
             "dividend": {
               "score": 70,
-              "note": "配当利回り 144.00% (高め・要持続性確認)",
-              "value": 1.44
+              "note": "配当利回り 260.00% (高め・要持続性確認)",
+              "value": 2.6
             }
           },
           "growth": {
             "revenue_growth": {
-              "score": 95,
-              "note": "売上成長 +46.5% (急成長)",
-              "value": 0.465
+              "score": 55,
+              "note": "売上成長 +0.4% (微増)",
+              "value": 0.004
             },
             "earnings_growth": {
-              "score": 95,
-              "note": "利益成長 +576.8% (急成長)",
-              "value": 5.768
+              "score": 75,
+              "note": "利益成長 +12.7%",
+              "value": 0.127
             },
             "roe": {
-              "score": 95,
-              "note": "ROE 46.9% (非常に高効率)",
-              "value": 0.46872002
+              "score": 70,
+              "note": "ROE 12.9%",
+              "value": 0.1291
             },
             "operating_margin": {
-              "score": 60,
-              "note": "営業利益率 12.2%",
-              "value": 0.12218001
+              "score": 90,
+              "note": "営業利益率 32.9% (高収益体質)",
+              "value": 0.32911
             },
             "target_upside": {
               "score": 80,
-              "note": "目標まで +21.4%",
-              "current": 332.46,
-              "target": 403.72705
+              "note": "目標まで +23.9%",
+              "current": 78.4,
+              "target": 97.15385
             }
           },
           "timing": {
             "fifty_two_week_position": {
-              "score": 60,
-              "note": "52週中位 (高値から-28.0%)",
-              "low": 159.9,
-              "high": 461.52,
-              "current": 332.46
+              "score": 80,
+              "note": "52週下半分 (高値から-19.8%)",
+              "low": 72.52,
+              "high": 97.76,
+              "current": 78.4
             },
             "return_6m": {
-              "score": 40,
-              "note": "6ヶ月 +29.5% (上昇局面)",
-              "value": 0.29495136465554683
+              "score": 75,
+              "note": "6ヶ月 -5.4%",
+              "value": -0.05393861233766917
+            }
+          },
+          "market": "US"
+        },
+        {
+          "ticker": "GS",
+          "name": "Goldman Sachs Group, Inc. (The)",
+          "sector": "Financial Services",
+          "industry": "Capital Markets",
+          "price": 822.92,
+          "market_cap": 237358596096,
+          "currency": "USD",
+          "total_score": 75.8,
+          "axis_scores": {
+            "value": 60.5,
+            "growth": 85.0,
+            "timing": 88.0
+          },
+          "value": {
+            "trailing_pe": {
+              "score": 85,
+              "note": "PER割安 (11.8)",
+              "value": 11.832063
+            },
+            "forward_pe": {
+              "score": 80,
+              "note": "予想PER割安 (11.1)",
+              "value": 11.067225
+            },
+            "pbr": {
+              "score": 55,
+              "note": "PBR 平均 (2.24)",
+              "value": 2.242735
+            },
+            "peg": {
+              "score": 20,
+              "note": "PEG割高 (4.23)",
+              "value": 4.23
+            },
+            "dividend": {
+              "score": 70,
+              "note": "配当利回り 246.00% (高め・要持続性確認)",
+              "value": 2.46
+            }
+          },
+          "growth": {
+            "revenue_growth": {
+              "score": 85,
+              "note": "売上成長 +23.3%",
+              "value": 0.233
+            },
+            "earnings_growth": {
+              "score": 85,
+              "note": "利益成長 +38.8%",
+              "value": 0.388
+            },
+            "roe": {
+              "score": 85,
+              "note": "ROE 17.7% (高効率)",
+              "value": 0.17712
+            },
+            "operating_margin": {
+              "score": 90,
+              "note": "営業利益率 39.5% (高収益体質)",
+              "value": 0.39498
+            },
+            "target_upside": {
+              "score": 80,
+              "note": "目標まで +22.8%",
+              "current": 822.92,
+              "target": 1010.5238
+            }
+          },
+          "timing": {
+            "fifty_two_week_position": {
+              "score": 90,
+              "note": "52週下位20%圏 (高値から-28.7%)",
+              "low": 770.09,
+              "high": 1153.99,
+              "current": 822.92
+            },
+            "return_6m": {
+              "score": 85,
+              "note": "6ヶ月 -24.8% (調整局面)",
+              "value": -0.2481274735545408
+            }
+          },
+          "market": "US"
+        },
+        {
+          "ticker": "MS",
+          "name": "Morgan Stanley",
+          "sector": "Financial Services",
+          "industry": "Capital Markets",
+          "price": 168.21,
+          "market_cap": 262919618560,
+          "currency": "USD",
+          "total_score": 75.1,
+          "axis_scores": {
+            "value": 68.8,
+            "growth": 75.0,
+            "timing": 88.0
+          },
+          "value": {
+            "trailing_pe": {
+              "score": 70,
+              "note": "PER やや割安 (13.3)",
+              "value": 13.339414
+            },
+            "forward_pe": {
+              "score": 80,
+              "note": "予想PER割安 (12.3)",
+              "value": 12.333812
+            },
+            "pbr": {
+              "score": 55,
+              "note": "PBR 平均 (2.45)",
+              "value": 2.4523625
+            },
+            "peg": {
+              "score": 65,
+              "note": "PEG 適正 (1.34)",
+              "value": 1.34
+            },
+            "dividend": {
+              "score": 70,
+              "note": "配当利回り 274.00% (高め・要持続性確認)",
+              "value": 2.74
+            }
+          },
+          "growth": {
+            "revenue_growth": {
+              "score": 70,
+              "note": "売上成長 +10.8%",
+              "value": 0.108
+            },
+            "earnings_growth": {
+              "score": 60,
+              "note": "利益成長 +8.2%",
+              "value": 0.082
+            },
+            "roe": {
+              "score": 85,
+              "note": "ROE 18.0% (高効率)",
+              "value": 0.18035
+            },
+            "operating_margin": {
+              "score": 90,
+              "note": "営業利益率 40.2% (高収益体質)",
+              "value": 0.40196
+            },
+            "target_upside": {
+              "score": 80,
+              "note": "目標まで +24.2%",
+              "current": 168.21,
+              "target": 208.90909
+            }
+          },
+          "timing": {
+            "fifty_two_week_position": {
+              "score": 90,
+              "note": "52週下位20%圏 (高値から-27.6%)",
+              "low": 152.8,
+              "high": 232.25,
+              "current": 168.21
+            },
+            "return_6m": {
+              "score": 85,
+              "note": "6ヶ月 -25.1% (調整局面)",
+              "value": -0.25066755558522247
             }
           },
           "market": "US"
